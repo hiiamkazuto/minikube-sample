@@ -1,0 +1,4 @@
+[tools]
+istioctl = "latest"
+kind = "latest"
+kubectl = "latest"
